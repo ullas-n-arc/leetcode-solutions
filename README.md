@@ -415,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2381-shifting-letters-ii](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/2381-shifting-letters-ii) |
 | [2409-count-days-spent-together](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/2409-count-days-spent-together) |
@@ -477,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [2262-total-appeal-of-a-string](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -735,6 +737,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ullas-n-arc/leetcode-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
